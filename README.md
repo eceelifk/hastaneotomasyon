@@ -29,25 +29,6 @@ veya IDE'nizden `LoginRegisterUI.java` içindeki `main` metodunu çalıştırın
 | ayse@hastane.com       | doktor123  | Doktor |
 | hasta@hastane.com      | hasta123   | Hasta  |
 
-## Yapılan Düzeltmeler ve Yeni Özellikler
 
-### 🐛 Düzeltilen Hatalar
-- **DatabaseConnection**: Bağlantı koptuğunda otomatik yeniden bağlanma eklendi
-- **LoginRegisterUI**: GridLayout hizalama sorunu düzeltildi, GridBagLayout ile yeniden yazıldı
-- **UserDAO.deleteUser**: Kullanıcı silinirken orphan randevular da silinir (cascade transaction)
-- **AppointmentDAO**: `cancelAppointment` ve `completeAppointment` sadece AKTIF randevularda çalışır
-- **PatientDashboard**: Saat alanına serbest metin yerine sabit saat listesi (JComboBox) geldi
-- **PatientDashboard**: Geçmiş tarihe randevu alınmasını engelleme eklendi
-- **PatientDashboard**: Tarih format doğrulama eklendi
 
-### ✨ Yeni Özellikler
-- **Şifreyi Göster/Gizle**: Giriş ve kayıt ekranlarında checkbox ile şifre görünürlüğü
-- **Saat Seçici Dropdown**: 08:00–16:30 arası hazır saat slotları (hatalı format girişi engellendi)
-- **Mükerrer E-posta Kontrolü**: Kayıt sırasında anlamlı hata mesajı gösterilir
-- **Admin İstatistik Paneli**: Hasta / Doktor / Admin ve toplam kullanıcı sayısı
-- **Bugünün Randevusu Vurgusu**: Doktor panelinde bugünkü randevular sarı ile işaretlenir
-- **Çok Satırlı Reçete Girişi**: Doktor muayene notunu büyük bir metin alanına girebilir
-- **Enter Tuşu ile Giriş**: Şifre alanında Enter'a basınca giriş yapılır
-- **Kayıt Sonrası Sekme Geçişi**: Kayıt başarılıysa Giriş Yap sekmesine otomatik geçiş
-- **7 Poliklinik Seçeneği**: Ortopedi ve Dermatoloji eklendi
-- **Randevu Listesi Tarih Sıralaması**: Randevular tarih/saat sırasına göre sıralı gösterilir
+
